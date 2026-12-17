@@ -140,7 +140,7 @@ I prefer systems that are:
 
 <div align="center">
 
-[![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=AhmedShahine1&bg_color=0d1117&color=67e8f9&line=a78bfa&point=22d3ee&hide_border=true)](https://github.com/AhmedShahine1)
+[![Contribution activity](https://gitshine.com/graph?username=AhmedShahine1&bg_color=0d1117&color=67e8f9&line=a78bfa&point=22d3ee&hide_border=true)](https://github.com/AhmedShahine1)
 
 [![Public GitHub statistics](https://github-readme-stats.vercel.app/api?username=AhmedShahine1&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=a78bfa&text_color=c9d1d9)](https://github.com/AhmedShahine1)
 [![Public repository languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedShahine1&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9)](https://github.com/AhmedShahine1?tab=repositories)
