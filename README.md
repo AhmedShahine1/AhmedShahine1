@@ -1,26 +1,48 @@
 <div align="center">
 
-# Ahmed Shahine
+<img src="./assets/profile-hero.svg" alt="Ahmed Shahine — Backend-Focused Full-Stack .NET Engineer" width="100%"/>
 
-### Backend-Focused Full-Stack .NET Engineer
+[![Engineering focus](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1400&color=22D3EE&center=true&vCenter=true&width=650&lines=Enterprise+Systems+%26+SaaS;Architecture+%C2%B7+Performance+%C2%B7+Data;Exploring+Machine+Learning+%26+AI+Engineering)](https://ahmedshahine1.github.io)
 
-Building scalable enterprise systems with **.NET + Angular**, focused on architecture, performance, and real-world impact.
-
-**Production Systems · Architecture · Performance · Data**
-
-[Portfolio](https://ahmedshahine1.github.io) · [Resume](https://ahmedshahine1.github.io/resume.html) · [LinkedIn](https://linkedin.com/in/ahmed-hani-804120205)
-
-**Production systems · Architecture · Performance · Data · Product Engineering**
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ahmedshahine1.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-hani-804120205)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AhmedShahine1)
+[![Portfolio](https://img.shields.io/badge/Portfolio-17233A?style=for-the-badge&logo=googlechrome&logoColor=22D3EE)](https://ahmedshahine1.github.io)
+[![Resume](https://img.shields.io/badge/Resume-17233A?style=for-the-badge&logo=readme&logoColor=A78BFA)](https://ahmedshahine1.github.io/resume.html)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-17233A?style=for-the-badge&logo=linkedin&logoColor=67E8F9)](https://linkedin.com/in/ahmed-hani-804120205)
 
 </div>
 
 ---
 
-## Profile
+## Engineering dashboard
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### About me
+Backend-focused software engineer building enterprise applications and multi-tenant SaaS with .NET, Angular and SQL Server.
+
+### Engineering focus
+- Modular architecture and reliable APIs
+- Database performance and data design
+- Secure tenant boundaries
+- Real-time business workflows
+
+</td>
+<td width="50%" valign="top">
+
+### Core stack
+<img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,redis,rabbitmq,aws,docker,git,githubactions&perline=5" alt="Core technologies"/>
+
+**Data:** SQL Server · EF Core · Dapper
+
+### AI journey
+Developing a parallel specialization in Machine Learning and AI Engineering.
+
+</td>
+</tr>
+</table>
+
+## Professional profile
 
 I'm a software engineer specializing in **ASP.NET Core, Angular, SQL Server, and multi-tenant SaaS systems**. I enjoy working on products where backend architecture, frontend experience, data design, performance, and business workflows all matter.
 
@@ -30,7 +52,7 @@ I graduated in **2024** from **Cairo University — Faculty of Computers and Art
 
 ---
 
-## Impact
+## Engineering impact
 
 | **3+ years** | **60s → <2s** | **−45% p95** | **20k+ MAU** | **99%+ uptime** |
 |:---:|:---:|:---:|:---:|:---:|
@@ -38,7 +60,7 @@ I graduated in **2024** from **Cairo University — Faculty of Computers and Art
 
 ---
 
-## Tech Stack
+## Technology stack
 
 | Layer | Technologies |
 |---|---|
@@ -50,7 +72,7 @@ I graduated in **2024** from **Cairo University — Faculty of Computers and Art
 
 ---
 
-## Selected Engineering Work
+## Selected engineering work
 
 ### Enterprise CAFM Platform
 End-to-end engineering across operational modules including assets, PPM, work orders, attendance, access control, purchasing, materials, vendors, visitors, spare parts, and document management.
@@ -114,6 +136,19 @@ I prefer systems that are:
 
 ---
 
+## GitHub activity
+
+<div align="center">
+
+[![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=AhmedShahine1&bg_color=0d1117&color=67e8f9&line=a78bfa&point=22d3ee&hide_border=true)](https://github.com/AhmedShahine1)
+
+[![Public GitHub statistics](https://github-readme-stats.vercel.app/api?username=AhmedShahine1&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=a78bfa&text_color=c9d1d9)](https://github.com/AhmedShahine1)
+[![Public repository languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedShahine1&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9)](https://github.com/AhmedShahine1?tab=repositories)
+
+</div>
+
+---
+
 <div align="center">
 
 ### Let's Connect
@@ -123,3 +158,5 @@ I'm interested in **software engineering, SaaS architecture, backend systems, AI
 [Portfolio](https://ahmedshahine1.github.io) · [LinkedIn](https://linkedin.com/in/ahmed-hani-804120205) · [GitHub](https://github.com/AhmedShahine1)
 
 </div>
+
+<div align="center"><em>Build with purpose. Engineer for impact.</em></div>
